@@ -1,4 +1,4 @@
-2026-12-08 22:39:59
+2026-12-08 23:45:38
 [NbConvertApp] Converting notebook notebook/00_Data_Generation.ipynb to notebook
 [NbConvertApp] Writing 24419 bytes to notebook/00_Data_Generation.ipynb
 [NbConvertApp] Converting notebook notebook/00_Data_Generation.ipynb to html
@@ -10,32 +10,17 @@
 [NbConvertApp] Running bibtex 1 time: ['bibtex', 'notebook']
 [NbConvertApp] WARNING | bibtex had problems, most likely because there were no citations
 [NbConvertApp] PDF successfully created
-[NbConvertApp] Writing 64994 bytes to notebook/00_Data_Generation.pdf
+[NbConvertApp] Writing 64995 bytes to notebook/00_Data_Generation.pdf
 [NbConvertApp] Converting notebook notebook/01_Final_Lab_Notebook.ipynb to notebook
-[NbConvertApp] Writing 116526 bytes to notebook/01_Final_Lab_Notebook.ipynb
+[NbConvertApp] Writing 128841 bytes to notebook/01_Final_Lab_Notebook.ipynb
 [NbConvertApp] Converting notebook notebook/01_Final_Lab_Notebook.ipynb to html
-[NbConvertApp] Writing 516786 bytes to notebook/01_Final_Lab_Notebook.html
+[NbConvertApp] Writing 547338 bytes to notebook/01_Final_Lab_Notebook.html
 [NbConvertApp] Converting notebook notebook/01_Final_Lab_Notebook.ipynb to pdf
-[NbConvertApp] Writing 172512 bytes to notebook.tex
+[NbConvertApp] Writing 191199 bytes to notebook.tex
 [NbConvertApp] Building PDF
 [NbConvertApp] Running xelatex 3 times: ['xelatex', 'notebook.tex', '-quiet']
 [NbConvertApp] Running bibtex 1 time: ['bibtex', 'notebook']
 [NbConvertApp] WARNING | bibtex had problems, most likely because there were no citations
 [NbConvertApp] PDF successfully created
-[NbConvertApp] Writing 168837 bytes to notebook/01_Final_Lab_Notebook.pdf
-[NbConvertApp] Converting notebook notebook/02_Build_Slides.ipynb to notebook
-[NbConvertApp] Writing 2892974 bytes to notebook/02_Build_Slides.ipynb
-[NbConvertApp] Converting notebook notebook/02_Build_Slides.ipynb to html
-[NbConvertApp] WARNING | Alternative text is missing on 1 image(s).
-[NbConvertApp] Writing 2707499 bytes to notebook/02_Build_Slides.html
-[NbConvertApp] Converting notebook notebook/02_Build_Slides.ipynb to pdf
-[NbConvertApp] Support files will be in 02_Build_Slides_files/
-[NbConvertApp] Making directory ./02_Build_Slides_files
-[NbConvertApp] Writing 94094 bytes to notebook.tex
-[NbConvertApp] Building PDF
-[NbConvertApp] Running xelatex 3 times: ['xelatex', 'notebook.tex', '-quiet']
-[NbConvertApp] Running bibtex 1 time: ['bibtex', 'notebook']
-[NbConvertApp] WARNING | bibtex had problems, most likely because there were no citations
-[NbConvertApp] PDF successfully created
-[NbConvertApp] Writing 1774726 bytes to notebook/02_Build_Slides.pdf
-2026-12-08 22:41:56
+[NbConvertApp] Writing 181367 bytes to notebook/01_Final_Lab_Notebook.pdf
+2026-12-08 23:47:10

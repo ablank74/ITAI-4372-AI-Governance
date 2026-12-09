@@ -5,17 +5,14 @@ Module 12: it ranks incoming patient portal messages by urgency (routine, same-d
 message before the refill request. The container builds that model and then does the Responsible AI work around it. Everything runs in
 Docker, CPU only, nothing is installed on the host (course rule 1). Deleting this folder removes everything.
 
-**About the public repo.** The GitHub copy of this folder holds notebooks 00 and 01 with their outputs, the data, the model
-export and the Docker files. Notebooks 02 (slides) and 03 (docx export) and the report drafts are course submission files and are
-not in the repo, so `run.ps1` skips them when they are missing.
+This container only runs the lab (data, model, privacy, safety, robustness and explanation work). It does not build the slides or the
+report document.
 
 ## Run it
 
 ```
-.\run.ps1                 # build image, execute notebooks 00, 01 and 02, export .ipynb + .html + .pdf for each (about 2 minutes, log in output\run_log.txt)
-.\run.ps1 -Stage lab      # notebooks 00 and 01 only (data + analysis)
+.\run.ps1                 # build image, execute notebooks 00 and 01, export .ipynb + .html + .pdf for each (about 2 minutes, log in output\run_log.txt)
 .\run.ps1 -Stage jupyter  # Jupyter Lab at http://localhost:8890 to explore
-.\run.ps1 -Stage export   # notebook 03: Markdown -> .docx, only after Final_Draft.md is final (see "Not built yet")
 ```
 
 **There are no standalone .py files.** All code lives in the notebooks, so each notebook, saved with its output, is the evidence
@@ -32,8 +29,6 @@ No Ollama or GPU is used in this module.
 | `Dockerfile`, `requirements.txt` | python 3.11 + pandoc + LaTeX (so `nbconvert --to pdf` runs inside the container) + numpy, pandas, scikit-learn, matplotlib, `dp-accounting`, Jupyter |
 | `notebook/00_Data_Generation.ipynb` | Generates the **synthetic** dataset `data/careque_messages.csv` (10,000 messages, English and Spanish, 3 clinics) from hand-written templates, fixed seed |
 | `notebook/01_Final_Lab_Notebook.ipynb` | The lab. Section 0 is the library (softmax model, FedAvg, DP-SGD with a Renyi-DP accountant, subgroup safety metrics, robustness tests, explanations, commented to teach). Sections 1-9 are the analysis. Section 8 writes the Model Card and Datasheet from the saved results so the documents cannot drift from the evidence |
-| `notebook/02_Build_Slides.ipynb` | Builds `../Final_Presentation.pptx` from `../Final_Slides_Draft.md`, renders the slides, checks ASCII, and shows a contact sheet of the rendered slides |
-| `notebook/03_Export_Docx.ipynb` | Markdown -> .docx exporter (from Module 14), now pointed at `Final_Draft.md`. **Not executed yet**, on purpose: it runs only after the draft is final |
 | `notebook/*.html`, `notebook/*.pdf` | Executed copies of each notebook with all tables and figures |
 | `output/results.json` | Every number the report and slides use |
 | `output/MODEL_CARD.md`, `output/DATASHEET.md` | The documentation artifacts the assignment asks for |
@@ -81,7 +76,6 @@ No Ollama or GPU is used in this module.
 - DP hyperparameters (learning rate, clip) were set once, not tuned per epsilon, because tuning on private data spends privacy budget.
 - Race and ethnicity are not in the data, which is a real gap for a fairness audit.
 
-## Not built yet
+## Related
 
-- The `.docx` export of the report (`../Final_Draft.md` exists, DRAFT 1). `notebook/03_Export_Docx.ipynb` is pointed at it but not run. Its output name and checks (ASCII, no em-dashes) still need a review before the first run.
-- The clickable interface is built, in the separate `../demo/` container set (see `../demo/README.md`). Notebook 01 section 7b exports the model it serves.
+The clickable interface is in the separate `../demo/` container set (see `../demo/README.md`). Notebook 01 section 7b exports the model it serves.

@@ -13,7 +13,3 @@ RUN apt-get update \
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 ENV PYTHONDONTWRITEBYTECODE=1 MPLBACKEND=Agg WORK=/work
-# Slide rendering for visual QA of the .pptx (02_Build_Slides.ipynb: pptx -> pdf -> jpg). Own last layer so the layers above stay cached.
-RUN apt-get update \
- && apt-get install -y --no-install-recommends libreoffice-impress poppler-utils fonts-liberation fonts-crosextra-carlito fonts-crosextra-caladea \
- && rm -rf /var/lib/apt/lists/*

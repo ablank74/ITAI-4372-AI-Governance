@@ -1,5 +1,5 @@
 # Allowlist: only the demo and the lab container (notebooks 00 and 01 with their outputs) go in this repo.
-# The report, slides and the slide/docx notebooks stay local.
+# The report, slides, the deck builder (deck/) and the archived builders stay local.
 /*
 !/.gitignore
 !/.gitattributes
