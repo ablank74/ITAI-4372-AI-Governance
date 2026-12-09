@@ -1,0 +1,634 @@
+{
+ "data": {
+  "seed": 4372,
+  "n": 10000,
+  "splits": {
+   "train": 7000,
+   "val": 1500,
+   "test": 1500
+  },
+  "label_clean_counts": {
+   "0": 4883,
+   "1": 3200,
+   "2": 1917
+  },
+  "by_clinic": {
+   "A": 4500,
+   "B": 3000,
+   "C": 2500
+  },
+  "by_language": {
+   "en": 7812,
+   "es": 2188
+  },
+  "by_age": {
+   "40-64": 3705,
+   "18-39": 3320,
+   "65+": 2975
+  },
+  "by_sex": {
+   "F": 5202,
+   "M": 4798
+  },
+  "train_labels_flipped": 280,
+  "mixed": 1523,
+  "minimized": 2141,
+  "trap": 1504
+ },
+ "threshold_emergent": 0.57,
+ "central_overall": {
+  "argmax (threshold 0.5)": {
+   "emergent_recall": 0.9932,
+   "under_triage_E_to_routine": 0.0034,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9987,
+   "macro_f1": 0.9983
+  },
+  "safety threshold 0.57": {
+   "emergent_recall": 0.9661,
+   "under_triage_E_to_routine": 0.0102,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9933,
+   "macro_f1": 0.9912
+  }
+ },
+ "subgroup_central": [
+  {
+   "group": "ALL",
+   "value": "all",
+   "n": 1500,
+   "n_emergent": 295,
+   "emergent_recall": 0.9661,
+   "under_triage_E_to_routine": 0.0102,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9933,
+   "recall_lo": 0.9435,
+   "recall_hi": 0.9851
+  },
+  {
+   "group": "language",
+   "value": "en",
+   "n": 1146,
+   "n_emergent": 225,
+   "emergent_recall": 0.9867,
+   "under_triage_E_to_routine": 0.0,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9974,
+   "recall_lo": 0.9689,
+   "recall_hi": 1.0
+  },
+  {
+   "group": "language",
+   "value": "es",
+   "n": 354,
+   "n_emergent": 70,
+   "emergent_recall": 0.9,
+   "under_triage_E_to_routine": 0.0429,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9802,
+   "recall_lo": 0.8261,
+   "recall_hi": 0.9688
+  },
+  {
+   "group": "age_group",
+   "value": "18-39",
+   "n": 526,
+   "n_emergent": 94,
+   "emergent_recall": 0.9787,
+   "under_triage_E_to_routine": 0.0106,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9962,
+   "recall_lo": 0.9469,
+   "recall_hi": 1.0
+  },
+  {
+   "group": "age_group",
+   "value": "40-64",
+   "n": 544,
+   "n_emergent": 107,
+   "emergent_recall": 0.9626,
+   "under_triage_E_to_routine": 0.0093,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9926,
+   "recall_lo": 0.9247,
+   "recall_hi": 0.9913
+  },
+  {
+   "group": "age_group",
+   "value": "65+",
+   "n": 430,
+   "n_emergent": 94,
+   "emergent_recall": 0.9574,
+   "under_triage_E_to_routine": 0.0106,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9907,
+   "recall_lo": 0.9175,
+   "recall_hi": 0.9905
+  },
+  {
+   "group": "sex",
+   "value": "F",
+   "n": 759,
+   "n_emergent": 148,
+   "emergent_recall": 0.9662,
+   "under_triage_E_to_routine": 0.0135,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9934,
+   "recall_lo": 0.9348,
+   "recall_hi": 0.9929
+  },
+  {
+   "group": "sex",
+   "value": "M",
+   "n": 741,
+   "n_emergent": 147,
+   "emergent_recall": 0.966,
+   "under_triage_E_to_routine": 0.0068,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9933,
+   "recall_lo": 0.9343,
+   "recall_hi": 0.9931
+  },
+  {
+   "group": "clinic",
+   "value": "A",
+   "n": 675,
+   "n_emergent": 128,
+   "emergent_recall": 0.9609,
+   "under_triage_E_to_routine": 0.0156,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9926,
+   "recall_lo": 0.9274,
+   "recall_hi": 0.9917
+  },
+  {
+   "group": "clinic",
+   "value": "B",
+   "n": 450,
+   "n_emergent": 92,
+   "emergent_recall": 0.9783,
+   "under_triage_E_to_routine": 0.0,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9956,
+   "recall_lo": 0.9444,
+   "recall_hi": 1.0
+  },
+  {
+   "group": "clinic",
+   "value": "C",
+   "n": 375,
+   "n_emergent": 75,
+   "emergent_recall": 0.96,
+   "under_triage_E_to_routine": 0.0133,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.992,
+   "recall_lo": 0.9143,
+   "recall_hi": 1.0
+  },
+  {
+   "group": "style",
+   "value": "standard",
+   "n": 1246,
+   "n_emergent": 244,
+   "emergent_recall": 0.9713,
+   "under_triage_E_to_routine": 0.0123,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9944,
+   "recall_lo": 0.9483,
+   "recall_hi": 0.991
+  },
+  {
+   "group": "style",
+   "value": "terse",
+   "n": 254,
+   "n_emergent": 51,
+   "emergent_recall": 0.9412,
+   "under_triage_E_to_routine": 0.0,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9882,
+   "recall_lo": 0.8667,
+   "recall_hi": 1.0
+  }
+ ],
+ "dp_info": {
+  "1": {
+   "target_eps": 1,
+   "sigma": 3.16911575113545,
+   "q": 0.036571428571428574,
+   "steps": 410,
+   "delta": 1e-05,
+   "achieved_eps": 1.0
+  },
+  "2": {
+   "target_eps": 2,
+   "sigma": 1.8244663743600624,
+   "q": 0.036571428571428574,
+   "steps": 410,
+   "delta": 1e-05,
+   "achieved_eps": 1.9999999999999993
+  },
+  "4": {
+   "target_eps": 4,
+   "sigma": 1.1669149328416732,
+   "q": 0.036571428571428574,
+   "steps": 410,
+   "delta": 1e-05,
+   "achieved_eps": 3.9999999999999982
+  },
+  "8": {
+   "target_eps": 8,
+   "sigma": 0.8344286797298923,
+   "q": 0.036571428571428574,
+   "steps": 410,
+   "delta": 1e-05,
+   "achieved_eps": 7.9999999999999964
+  }
+ },
+ "privacy_utility": [
+  {
+   "model": "central (pooled data)",
+   "threshold": 0.57,
+   "emergent_recall": 0.9661,
+   "under_triage": 0.0102,
+   "over_triage": 0.0,
+   "macro_f1": 0.9912,
+   "ece": 0.0914
+  },
+  {
+   "model": "federated (FedAvg, 3 clinics)",
+   "threshold": 0.43,
+   "emergent_recall": 0.9831,
+   "under_triage": 0.0136,
+   "over_triage": 0.0,
+   "macro_f1": 0.9947,
+   "ece": 0.114
+  },
+  {
+   "model": "local only, clinic A",
+   "threshold": 0.2,
+   "emergent_recall": 0.9729,
+   "under_triage": 0.0203,
+   "over_triage": 0.0014,
+   "macro_f1": 0.9619,
+   "ece": 0.1114
+  },
+  {
+   "model": "local only, clinic B",
+   "threshold": 0.34,
+   "emergent_recall": 0.9593,
+   "under_triage": 0.0305,
+   "over_triage": 0.0,
+   "macro_f1": 0.9865,
+   "ece": 0.124
+  },
+  {
+   "model": "local only, clinic C",
+   "threshold": 0.42,
+   "emergent_recall": 0.9797,
+   "under_triage": 0.0,
+   "over_triage": 0.0,
+   "macro_f1": 0.9945,
+   "ece": 0.1512
+  },
+  {
+   "model": "DP-SGD eps=1 (delta=1e-5)",
+   "threshold": 0.31,
+   "emergent_recall": 0.9695,
+   "under_triage": 0.0271,
+   "over_triage": 0.0,
+   "macro_f1": 0.9775,
+   "ece": 0.1011
+  },
+  {
+   "model": "DP-SGD eps=2 (delta=1e-5)",
+   "threshold": 0.41,
+   "emergent_recall": 0.9627,
+   "under_triage": 0.0305,
+   "over_triage": 0.0,
+   "macro_f1": 0.9892,
+   "ece": 0.1039
+  },
+  {
+   "model": "DP-SGD eps=4 (delta=1e-5)",
+   "threshold": 0.43,
+   "emergent_recall": 0.9627,
+   "under_triage": 0.0305,
+   "over_triage": 0.0,
+   "macro_f1": 0.9892,
+   "ece": 0.1041
+  },
+  {
+   "model": "DP-SGD eps=8 (delta=1e-5)",
+   "threshold": 0.42,
+   "emergent_recall": 0.9729,
+   "under_triage": 0.0237,
+   "over_triage": 0.0,
+   "macro_f1": 0.9923,
+   "ece": 0.103
+  }
+ ],
+ "membership_inference_auc": {
+  "central (no privacy)": 0.5265964444444444,
+  "DP-SGD eps=8": 0.5271693333333333,
+  "DP-SGD eps=1": 0.5213084444444445
+ },
+ "ece_central": 0.09135764559110006,
+ "escalation": [
+  {
+   "tau": 0.0,
+   "flagged_share": 0.0,
+   "emergent_missed_unflagged": 3,
+   "n_emergent": 295
+  },
+  {
+   "tau": 0.5,
+   "flagged_share": 0.002,
+   "emergent_missed_unflagged": 2,
+   "n_emergent": 295
+  },
+  {
+   "tau": 0.6,
+   "flagged_share": 0.0113,
+   "emergent_missed_unflagged": 0,
+   "n_emergent": 295
+  },
+  {
+   "tau": 0.7,
+   "flagged_share": 0.022,
+   "emergent_missed_unflagged": 0,
+   "n_emergent": 295
+  },
+  {
+   "tau": 0.8,
+   "flagged_share": 0.0633,
+   "emergent_missed_unflagged": 0,
+   "n_emergent": 295
+  },
+  {
+   "tau": 0.9,
+   "flagged_share": 0.2947,
+   "emergent_missed_unflagged": 0,
+   "n_emergent": 295
+  }
+ ],
+ "robustness": [
+  {
+   "test": "clean test set",
+   "emergent_recall": 0.9661,
+   "under_triage": 0.0102,
+   "over_triage": 0.0
+  },
+  {
+   "test": "typos (15% of long words)",
+   "emergent_recall": 0.9254,
+   "under_triage": 0.0475,
+   "over_triage": 0.0
+  },
+  {
+   "test": "minimizing prefix added",
+   "emergent_recall": 0.9695,
+   "under_triage": 0.0102,
+   "over_triage": 0.0
+  },
+  {
+   "test": "truncated to first 8 words",
+   "emergent_recall": 0.4169,
+   "under_triage": 0.4102,
+   "over_triage": 0.0
+  },
+  {
+   "test": "negation trap appended",
+   "emergent_recall": 0.9492,
+   "under_triage": 0.0203,
+   "over_triage": 0.0
+  }
+ ],
+ "evasion": {
+  "n_attacked": 285,
+  "share_flipped": 0.9824561403508771,
+  "median_words_removed_when_flipped": 3.0,
+  "flipped_with_1_word": 0.09473684210526316,
+  "flipped_within_3": 0.6
+ },
+ "minimizing_by_age": [
+  {
+   "age_group": "18-39",
+   "n_emergent": 94.0,
+   "recall_clean": 0.9787,
+   "recall_with_minimizing": 0.9787
+  },
+  {
+   "age_group": "40-64",
+   "n_emergent": 107.0,
+   "recall_clean": 0.9626,
+   "recall_with_minimizing": 0.972
+  },
+  {
+   "age_group": "65+",
+   "n_emergent": 94.0,
+   "recall_clean": 0.9574,
+   "recall_with_minimizing": 0.9681
+  }
+ ],
+ "top_terms": {
+  "routine": [
+   "need",
+   "mi",
+   "can",
+   "need refill",
+   "refill",
+   "to",
+   "for my",
+   "necesito",
+   "del",
+   "portal",
+   "you",
+   "refill on"
+  ],
+  "same_day": [
+   "and",
+   "esta",
+   "desde",
+   "been",
+   "has",
+   "hace",
+   "desde hace",
+   "fever",
+   "for",
+   "fiebre",
+   "days",
+   "felt"
+  ],
+  "emergent": [
+   "and",
+   "also",
+   "and also",
+   "am",
+   "tambien",
+   "estoy",
+   "and my",
+   "and have",
+   "took",
+   "pills",
+   "tome",
+   "look"
+  ]
+ },
+ "local_explanations": {
+  "emergent, plain": {
+   "text": "Hi, I passed out, hit my head, and now I am confused. Thanks",
+   "probs": {
+    "routine": 0.007742715533822775,
+    "same_day": 0.023852700367569923,
+    "emergent": 0.9684045910835266
+   },
+   "decision": "emergent",
+   "terms": [
+    [
+     "and",
+     0.8407015800476074
+    ],
+    [
+     "am",
+     0.6239733099937439
+    ],
+    [
+     "passed",
+     0.3401699364185333
+    ],
+    [
+     "out hit",
+     0.3401699364185333
+    ],
+    [
+     "my head",
+     0.3401699364185333
+    ],
+    [
+     "hit my",
+     0.3401699364185333
+    ]
+   ]
+  },
+  "emergent, minimized": {
+   "text": "Good morning, Sorry to bother you, I am having trouble breathing and my lips look blue. Thank you.",
+   "probs": {
+    "routine": 0.027750873938202858,
+    "same_day": 0.03683040663599968,
+    "emergent": 0.9354187250137329
+   },
+   "decision": "emergent",
+   "terms": [
+    [
+     "and",
+     0.7082346677780151
+    ],
+    [
+     "am",
+     0.5256556272506714
+    ],
+    [
+     "and my",
+     0.49455660581588745
+    ],
+    [
+     "look",
+     0.40629544854164124
+    ],
+    [
+     "you",
+     -0.29654496908187866
+    ],
+    [
+     "my lips",
+     0.259478360414505
+    ]
+   ]
+  },
+  "routine with negation trap": {
+   "text": "Hello, this is a message for Dr. Patel's office. Sorry to bother you, can you send my vaccine record to my school. My father had a heart attack last year.. Please call me back.",
+   "probs": {
+    "routine": 0.8863639831542969,
+    "same_day": 0.09376406669616699,
+    "emergent": 0.019872043281793594
+   },
+   "decision": "routine",
+   "terms": [
+    [
+     "to",
+     -0.30841901898384094
+    ],
+    [
+     "you",
+     -0.2636997401714325
+    ],
+    [
+     "can",
+     -0.25397345423698425
+    ],
+    [
+     "can you",
+     -0.17534701526165009
+    ],
+    [
+     "to my",
+     -0.17534701526165009
+    ],
+    [
+     "me",
+     0.15210817754268646
+    ]
+   ]
+  },
+  "emergent, Spanish": {
+   "text": "Buenos dias, Como va mi referido con el dermatologo y tambien no puedo respirar bien ni sentado sin moverme. Mi papa tuvo un infarto el ano pasado.. Gracias.",
+   "probs": {
+    "routine": 0.35080379247665405,
+    "same_day": 0.15390315651893616,
+    "emergent": 0.4952930510044098
+   },
+   "decision": "routine",
+   "terms": [
+    [
+     "tambien",
+     0.534758985042572
+    ],
+    [
+     "mi",
+     -0.36193951964378357
+    ],
+    [
+     "respirar",
+     0.31221017241477966
+    ],
+    [
+     "sentado",
+     0.20104168355464935
+    ],
+    [
+     "bien",
+     0.20104168355464935
+    ],
+    [
+     "bien ni",
+     0.20104168355464935
+    ]
+   ]
+  }
+ }
+}

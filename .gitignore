@@ -1,14 +1,29 @@
-# Allowlist: only the demo and the exported model it serves go in this repo. Everything else in this folder stays local.
+# Allowlist: only the demo and the lab container (notebooks 00 and 01 with their outputs) go in this repo.
+# The report, slides and the slide/docx notebooks stay local.
 /*
 !/.gitignore
 !/.gitattributes
 !/README.md
 !/demo/
-!/container/
-/container/*
-!/container/output/
-/container/output/*
-!/container/output/model/
 /demo/state/
 /demo/web/node_modules/
 /demo/web/dist/
+!/container/
+/container/*
+!/container/Dockerfile
+!/container/requirements.txt
+!/container/run.ps1
+!/container/README.md
+!/container/data/
+!/container/notebook/
+/container/notebook/*
+!/container/notebook/00_Data_Generation.*
+!/container/notebook/01_Final_Lab_Notebook.*
+!/container/output/
+/container/output/*
+!/container/output/*.json
+!/container/output/*.md
+!/container/output/*.png
+!/container/output/run_log.txt
+!/container/output/model/
+!/container/output/_v1_superseded/

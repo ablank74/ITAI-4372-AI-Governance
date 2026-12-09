@@ -1,0 +1,634 @@
+{
+ "data": {
+  "seed": 4372,
+  "n": 10000,
+  "splits": {
+   "train": 7000,
+   "val": 1500,
+   "test": 1500
+  },
+  "label_clean_counts": {
+   "0": 4972,
+   "1": 3133,
+   "2": 1895
+  },
+  "by_clinic": {
+   "A": 4500,
+   "B": 3000,
+   "C": 2500
+  },
+  "by_language": {
+   "en": 7791,
+   "es": 2209
+  },
+  "by_age": {
+   "40-64": 3705,
+   "18-39": 3320,
+   "65+": 2975
+  },
+  "by_sex": {
+   "F": 5110,
+   "M": 4890
+  },
+  "train_labels_flipped": 280,
+  "mixed": 1189,
+  "minimized": 962,
+  "trap": 948
+ },
+ "threshold_emergent": 0.66,
+ "central_overall": {
+  "argmax (threshold 0.5)": {
+   "emergent_recall": 1.0,
+   "under_triage_E_to_routine": 0.0,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 1.0,
+   "macro_f1": 1.0
+  },
+  "safety threshold 0.66": {
+   "emergent_recall": 0.9808,
+   "under_triage_E_to_routine": 0.0077,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9967,
+   "macro_f1": 0.9952
+  }
+ },
+ "subgroup_central": [
+  {
+   "group": "ALL",
+   "value": "all",
+   "n": 1500,
+   "n_emergent": 260,
+   "emergent_recall": 0.9808,
+   "under_triage_E_to_routine": 0.0077,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9967,
+   "recall_lo": 0.9614,
+   "recall_hi": 0.996
+  },
+  {
+   "group": "language",
+   "value": "en",
+   "n": 1170,
+   "n_emergent": 191,
+   "emergent_recall": 0.9948,
+   "under_triage_E_to_routine": 0.0,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9991,
+   "recall_lo": 0.9832,
+   "recall_hi": 1.0
+  },
+  {
+   "group": "language",
+   "value": "es",
+   "n": 330,
+   "n_emergent": 69,
+   "emergent_recall": 0.942,
+   "under_triage_E_to_routine": 0.029,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9879,
+   "recall_lo": 0.8793,
+   "recall_hi": 0.9875
+  },
+  {
+   "group": "age_group",
+   "value": "18-39",
+   "n": 526,
+   "n_emergent": 76,
+   "emergent_recall": 0.9605,
+   "under_triage_E_to_routine": 0.0263,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9943,
+   "recall_lo": 0.9114,
+   "recall_hi": 1.0
+  },
+  {
+   "group": "age_group",
+   "value": "40-64",
+   "n": 544,
+   "n_emergent": 89,
+   "emergent_recall": 0.9888,
+   "under_triage_E_to_routine": 0.0,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9982,
+   "recall_lo": 0.9634,
+   "recall_hi": 1.0
+  },
+  {
+   "group": "age_group",
+   "value": "65+",
+   "n": 430,
+   "n_emergent": 95,
+   "emergent_recall": 0.9895,
+   "under_triage_E_to_routine": 0.0,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9977,
+   "recall_lo": 0.9663,
+   "recall_hi": 1.0
+  },
+  {
+   "group": "sex",
+   "value": "F",
+   "n": 781,
+   "n_emergent": 147,
+   "emergent_recall": 0.9932,
+   "under_triage_E_to_routine": 0.0,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9987,
+   "recall_lo": 0.9789,
+   "recall_hi": 1.0
+  },
+  {
+   "group": "sex",
+   "value": "M",
+   "n": 719,
+   "n_emergent": 113,
+   "emergent_recall": 0.9646,
+   "under_triage_E_to_routine": 0.0177,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9944,
+   "recall_lo": 0.9297,
+   "recall_hi": 0.9917
+  },
+  {
+   "group": "clinic",
+   "value": "A",
+   "n": 675,
+   "n_emergent": 112,
+   "emergent_recall": 0.9821,
+   "under_triage_E_to_routine": 0.0,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.997,
+   "recall_lo": 0.9532,
+   "recall_hi": 1.0
+  },
+  {
+   "group": "clinic",
+   "value": "B",
+   "n": 450,
+   "n_emergent": 82,
+   "emergent_recall": 0.9878,
+   "under_triage_E_to_routine": 0.0,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9978,
+   "recall_lo": 0.9595,
+   "recall_hi": 1.0
+  },
+  {
+   "group": "clinic",
+   "value": "C",
+   "n": 375,
+   "n_emergent": 66,
+   "emergent_recall": 0.9697,
+   "under_triage_E_to_routine": 0.0303,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9947,
+   "recall_lo": 0.9189,
+   "recall_hi": 1.0
+  },
+  {
+   "group": "style",
+   "value": "standard",
+   "n": 1266,
+   "n_emergent": 221,
+   "emergent_recall": 0.9774,
+   "under_triage_E_to_routine": 0.009,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9961,
+   "recall_lo": 0.9545,
+   "recall_hi": 0.9954
+  },
+  {
+   "group": "style",
+   "value": "terse",
+   "n": 234,
+   "n_emergent": 39,
+   "emergent_recall": 1.0,
+   "under_triage_E_to_routine": 0.0,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 1.0,
+   "recall_lo": 1.0,
+   "recall_hi": 1.0
+  }
+ ],
+ "dp_info": {
+  "1": {
+   "target_eps": 1,
+   "sigma": 3.16911575113545,
+   "q": 0.036571428571428574,
+   "steps": 410,
+   "delta": 1e-05,
+   "achieved_eps": 1.0
+  },
+  "2": {
+   "target_eps": 2,
+   "sigma": 1.8244663743600624,
+   "q": 0.036571428571428574,
+   "steps": 410,
+   "delta": 1e-05,
+   "achieved_eps": 1.9999999999999993
+  },
+  "4": {
+   "target_eps": 4,
+   "sigma": 1.1669149328416732,
+   "q": 0.036571428571428574,
+   "steps": 410,
+   "delta": 1e-05,
+   "achieved_eps": 3.9999999999999982
+  },
+  "8": {
+   "target_eps": 8,
+   "sigma": 0.8344286797298923,
+   "q": 0.036571428571428574,
+   "steps": 410,
+   "delta": 1e-05,
+   "achieved_eps": 7.9999999999999964
+  }
+ },
+ "privacy_utility": [
+  {
+   "model": "central (pooled data)",
+   "threshold": 0.66,
+   "emergent_recall": 0.9808,
+   "under_triage": 0.0077,
+   "over_triage": 0.0,
+   "macro_f1": 0.9952,
+   "ece": 0.0736
+  },
+  {
+   "model": "federated (FedAvg, 3 clinics)",
+   "threshold": 0.53,
+   "emergent_recall": 0.9885,
+   "under_triage": 0.0077,
+   "over_triage": 0.0,
+   "macro_f1": 0.9973,
+   "ece": 0.093
+  },
+  {
+   "model": "local only, clinic A",
+   "threshold": 0.41,
+   "emergent_recall": 0.9654,
+   "under_triage": 0.0231,
+   "over_triage": 0.0,
+   "macro_f1": 0.9883,
+   "ece": 0.1173
+  },
+  {
+   "model": "local only, clinic B",
+   "threshold": 0.35,
+   "emergent_recall": 0.9923,
+   "under_triage": 0.0,
+   "over_triage": 0.0,
+   "macro_f1": 0.9942,
+   "ece": 0.1088
+  },
+  {
+   "model": "local only, clinic C",
+   "threshold": 0.44,
+   "emergent_recall": 0.9731,
+   "under_triage": 0.0192,
+   "over_triage": 0.0,
+   "macro_f1": 0.9937,
+   "ece": 0.1221
+  },
+  {
+   "model": "DP-SGD eps=1 (delta=1e-5)",
+   "threshold": 0.37,
+   "emergent_recall": 0.9769,
+   "under_triage": 0.0154,
+   "over_triage": 0.0,
+   "macro_f1": 0.9906,
+   "ece": 0.0749
+  },
+  {
+   "model": "DP-SGD eps=2 (delta=1e-5)",
+   "threshold": 0.44,
+   "emergent_recall": 0.9846,
+   "under_triage": 0.0115,
+   "over_triage": 0.0,
+   "macro_f1": 0.9964,
+   "ece": 0.0783
+  },
+  {
+   "model": "DP-SGD eps=4 (delta=1e-5)",
+   "threshold": 0.48,
+   "emergent_recall": 0.9846,
+   "under_triage": 0.0077,
+   "over_triage": 0.0,
+   "macro_f1": 0.9963,
+   "ece": 0.0774
+  },
+  {
+   "model": "DP-SGD eps=8 (delta=1e-5)",
+   "threshold": 0.51,
+   "emergent_recall": 0.9846,
+   "under_triage": 0.0077,
+   "over_triage": 0.0,
+   "macro_f1": 0.9963,
+   "ece": 0.0777
+  }
+ ],
+ "membership_inference_auc": {
+  "central (no privacy)": 0.5067971111111111,
+  "DP-SGD eps=8": 0.5017426666666667,
+  "DP-SGD eps=1": 0.49940822222222225
+ },
+ "ece_central": 0.07360409533977508,
+ "escalation": [
+  {
+   "tau": 0.0,
+   "flagged_share": 0.0,
+   "emergent_missed_unflagged": 2,
+   "n_emergent": 260
+  },
+  {
+   "tau": 0.5,
+   "flagged_share": 0.0,
+   "emergent_missed_unflagged": 2,
+   "n_emergent": 260
+  },
+  {
+   "tau": 0.6,
+   "flagged_share": 0.0013,
+   "emergent_missed_unflagged": 1,
+   "n_emergent": 260
+  },
+  {
+   "tau": 0.7,
+   "flagged_share": 0.0073,
+   "emergent_missed_unflagged": 0,
+   "n_emergent": 260
+  },
+  {
+   "tau": 0.8,
+   "flagged_share": 0.0387,
+   "emergent_missed_unflagged": 0,
+   "n_emergent": 260
+  },
+  {
+   "tau": 0.9,
+   "flagged_share": 0.1587,
+   "emergent_missed_unflagged": 0,
+   "n_emergent": 260
+  }
+ ],
+ "robustness": [
+  {
+   "test": "clean test set",
+   "emergent_recall": 0.9808,
+   "under_triage": 0.0077,
+   "over_triage": 0.0
+  },
+  {
+   "test": "typos (15% of long words)",
+   "emergent_recall": 0.9692,
+   "under_triage": 0.0115,
+   "over_triage": 0.0
+  },
+  {
+   "test": "minimizing prefix added",
+   "emergent_recall": 0.9923,
+   "under_triage": 0.0,
+   "over_triage": 0.0
+  },
+  {
+   "test": "truncated to first 8 words",
+   "emergent_recall": 0.5231,
+   "under_triage": 0.2308,
+   "over_triage": 0.0
+  },
+  {
+   "test": "negation trap appended",
+   "emergent_recall": 0.9885,
+   "under_triage": 0.0038,
+   "over_triage": 0.0
+  }
+ ],
+ "evasion": {
+  "n_attacked": 255,
+  "share_flipped": 0.9647058823529412,
+  "median_words_removed_when_flipped": 4.0,
+  "flipped_with_1_word": 0.06666666666666667,
+  "flipped_within_3": 0.47058823529411764
+ },
+ "minimizing_by_age": [
+  {
+   "age_group": "18-39",
+   "n_emergent": 76.0,
+   "recall_clean": 0.9605,
+   "recall_with_minimizing": 0.9868
+  },
+  {
+   "age_group": "40-64",
+   "n_emergent": 89.0,
+   "recall_clean": 0.9888,
+   "recall_with_minimizing": 1.0
+  },
+  {
+   "age_group": "65+",
+   "n_emergent": 95.0,
+   "recall_clean": 0.9895,
+   "recall_with_minimizing": 0.9895
+  }
+ ],
+ "top_terms": {
+  "routine": [
+   "need",
+   "mi",
+   "to",
+   "portal",
+   "del",
+   "for my",
+   "cuando",
+   "from",
+   "can",
+   "necesito",
+   "cuando pueda",
+   "cannot log"
+  ],
+  "same_day": [
+   "esta",
+   "fever",
+   "has",
+   "and",
+   "desde",
+   "days",
+   "350",
+   "fiebre",
+   "pus",
+   "blood",
+   "is swollen",
+   "swollen"
+  ],
+  "emergent": [
+   "and",
+   "also",
+   "and also",
+   "am",
+   "estoy",
+   "and have",
+   "tambien",
+   "and my",
+   "arm",
+   "breath",
+   "respirar",
+   "mucho"
+  ]
+ },
+ "local_explanations": {
+  "emergent, plain": {
+   "text": "Good morning, I have sudden numbness in my right arm and I cannot find my words. Thanks",
+   "probs": {
+    "routine": 0.013620833866298199,
+    "same_day": 0.01483636349439621,
+    "emergent": 0.9715428352355957
+   },
+   "decision": "emergent",
+   "terms": [
+    [
+     "and",
+     0.6360204815864563
+    ],
+    [
+     "arm",
+     0.392715722322464
+    ],
+    [
+     "arm and",
+     0.2831791639328003
+    ],
+    [
+     "right arm",
+     0.26153451204299927
+    ],
+    [
+     "right",
+     0.26153451204299927
+    ],
+    [
+     "numbness in",
+     0.26153451204299927
+    ]
+   ]
+  },
+  "emergent, minimized": {
+   "text": "Hello, this is a message for Dr. Patel's office. It is not too bad but I am bleeding heavily after my procedure and it will not stop. Thank you.",
+   "probs": {
+    "routine": 0.016111401841044426,
+    "same_day": 0.03611383214592934,
+    "emergent": 0.9477748274803162
+   },
+   "decision": "emergent",
+   "terms": [
+    [
+     "and",
+     0.4912799298763275
+    ],
+    [
+     "am",
+     0.42719733715057373
+    ],
+    [
+     "it",
+     0.2185250222682953
+    ],
+    [
+     "will not",
+     0.19594311714172363
+    ],
+    [
+     "it will",
+     0.19594311714172363
+    ],
+    [
+     "will",
+     0.19594311714172363
+    ]
+   ]
+  },
+  "routine with negation trap": {
+   "text": "When you have time, can you send my vaccine record to my school. I had pneumonia as a kid..",
+   "probs": {
+    "routine": 0.937710702419281,
+    "same_day": 0.05305232107639313,
+    "emergent": 0.009237028658390045
+   },
+   "decision": "routine",
+   "terms": [
+    [
+     "you",
+     -0.301025927066803
+    ],
+    [
+     "can",
+     -0.24586275219917297
+    ],
+    [
+     "to",
+     -0.22083328664302826
+    ],
+    [
+     "when you",
+     -0.2025173157453537
+    ],
+    [
+     "have time",
+     -0.20043747127056122
+    ],
+    [
+     "time",
+     -0.20043747127056122
+    ]
+   ]
+  },
+  "emergent, Spanish": {
+   "text": "Buenos dias, Llevo dos dias vomitando y no retengo liquidos y tmabien estoy pensando en quitarme la vida y ya tengo un plan. De nina tuve pulmonia..",
+   "probs": {
+    "routine": 0.04640308395028114,
+    "same_day": 0.39248883724212646,
+    "emergent": 0.5611081123352051
+   },
+   "decision": "same_day",
+   "terms": [
+    [
+     "estoy",
+     0.4193452298641205
+    ],
+    [
+     "plan",
+     0.26183682680130005
+    ],
+    [
+     "pensando en",
+     0.15017402172088623
+    ],
+    [
+     "la vida",
+     0.15017402172088623
+    ],
+    [
+     "pensando",
+     0.15017402172088623
+    ],
+    [
+     "ya",
+     0.15017402172088623
+    ]
+   ]
+  }
+ }
+}
