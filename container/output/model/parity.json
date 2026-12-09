@@ -1,0 +1,202 @@
+[
+ {
+  "text": "sorry to bother you i need refill for my chest pain medication",
+  "probs": [
+   0.9359385967254639,
+   0.05272121727466583,
+   0.011340214870870113
+  ]
+ },
+ {
+  "text": "Good morning, Sorry to bother you, I am having trouble breathing and my lips look blue. Thank you.",
+  "probs": [
+   0.027750883251428604,
+   0.03683041036128998,
+   0.9354187250137329
+  ]
+ },
+ {
+  "text": "No rush, I cannot log in to the patient portal. Thanks",
+  "probs": [
+   0.9391201138496399,
+   0.05205006152391434,
+   0.008829808793962002
+  ]
+ },
+ {
+  "text": "Good morning, Sorry to bother you, can I move my appointment from Tuesday to Thursday. Let me know.",
+  "probs": [
+   0.9021498560905457,
+   0.08490674197673798,
+   0.012943419627845287
+  ]
+ },
+ {
+  "text": "To the nurse: I need a refill for my chest pain medication. Please call me back.",
+  "probs": [
+   0.9019004106521606,
+   0.08417204767465591,
+   0.013927603140473366
+  ]
+ },
+ {
+  "text": "Hi, My cough is worse and now I have a fever and green phlegm. Let me know.",
+  "probs": [
+   0.006581677123904228,
+   0.9703195095062256,
+   0.023098871111869812
+  ]
+ },
+ {
+  "text": "To the nurse: I have felt dizzy since I started the new blood pressure pill. Thank you.",
+  "probs": [
+   0.01812887191772461,
+   0.9508216381072998,
+   0.031049426645040512
+  ]
+ },
+ {
+  "text": "My cough is worse and now I have a fever and green phlegm. Please call me back.",
+  "probs": [
+   0.006125624757260084,
+   0.9678365588188171,
+   0.02603788860142231
+  ]
+ },
+ {
+  "text": "Hello, Can I get a note saying I was sick last week with a cough. Thanks",
+  "probs": [
+   0.8752308487892151,
+   0.11541833728551865,
+   0.00935071986168623
+  ]
+ },
+ {
+  "text": "Hello, this is a message for Dr. Patel's office. Sorry to bother you, can you send my vaccine record to my school. My father had a heart attack last year.. Please call me back.",
+  "probs": [
+   0.8863639831542969,
+   0.0937640443444252,
+   0.019872035831212997
+  ]
+ },
+ {
+  "text": "Hello, this is a message for Dr. Patel's office. I have had a bad headache for three days and medicine does not help. Thank you.",
+  "probs": [
+   0.01428339071571827,
+   0.9569453597068787,
+   0.02877122163772583
+  ]
+ },
+ {
+  "text": "i cannot log in to patient portal and also i get chest tightness when i climb stairs but it goes away when i rest",
+  "probs": [
+   0.025599200278520584,
+   0.9242504239082336,
+   0.05015036463737488
+  ]
+ },
+ {
+  "text": "To the nurse: Can I move my appointment from Tuesday to Thursday. Thanks",
+  "probs": [
+   0.9187355041503906,
+   0.07168620079755783,
+   0.009578374214470387
+  ]
+ },
+ {
+  "text": "My arm has been numb on and off for a week. I had pneumonia as a kid.. Thanks",
+  "probs": [
+   0.03136894851922989,
+   0.9195868968963623,
+   0.04904413968324661
+  ]
+ },
+ {
+  "text": "I need a form filled out for my employer.",
+  "probs": [
+   0.9466371536254883,
+   0.04406927898526192,
+   0.009293562732636929
+  ]
+ },
+ {
+  "text": "Good morning, Whenever you get a chance, I cannot log in to the patient portal.",
+  "probs": [
+   0.9644156694412231,
+   0.030420873314142227,
+   0.0051634591072797775
+  ]
+ },
+ {
+  "text": "Hi, Probably nothing but I have a follow up visit about my knee pain, can we schedule it.",
+  "probs": [
+   0.9576534032821655,
+   0.03012029267847538,
+   0.012226357124745846
+  ]
+ },
+ {
+  "text": "Hello, this is a message for Dr. Patel's office. I get chest tightness when I climb stairs but it goes away when I rets.",
+  "probs": [
+   0.03254861384630203,
+   0.9362187385559082,
+   0.031232614070177078
+  ]
+ },
+ {
+  "text": "Good morning, Can you send my vaccine record to my school. Please call me back.",
+  "probs": [
+   0.8995470404624939,
+   0.0849500522017479,
+   0.015502838417887688
+  ]
+ },
+ {
+  "text": "Hi, I passed out, hit my head, and now I am confused. Thanks",
+  "probs": [
+   0.007742712274193764,
+   0.023852700367569923,
+   0.9684045910835266
+  ]
+ },
+ {
+  "text": "Hola, Me torci el tobillo ayer, esta hinchado y no puedo apoyarlo.",
+  "probs": [
+   0.035147715359926224,
+   0.9248562455177307,
+   0.039996009320020676
+  ]
+ },
+ {
+  "text": "Hello, The rash on my leg is spreading and it is red and warm. Please call me back.",
+  "probs": [
+   0.012558056972920895,
+   0.9364281892776489,
+   0.05101383104920387
+  ]
+ },
+ {
+  "text": "My son has had a fever of 103 for two days.",
+  "probs": [
+   0.020113127306103706,
+   0.9529877305030823,
+   0.026899196207523346
+  ]
+ },
+ {
+  "text": "my son has had fever of 103 for two days and also can you send my vaccine record to my school",
+  "probs": [
+   0.05134011432528496,
+   0.905960202217102,
+   0.042699724435806274
+  ]
+ },
+ {
+  "text": "I twisted my ankle yesterday, it is swollen and I cannot put weight on it. Please call me back.",
+  "probs": [
+   0.011218915693461895,
+   0.956951379776001,
+   0.031829655170440674
+  ]
+ }
+]

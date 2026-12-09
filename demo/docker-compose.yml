@@ -1,0 +1,20 @@
+# CareQueue demo: nginx (serves the TypeScript UI and proxies /api) + FastAPI (serves the notebook-trained model).
+# Everything builds inside Docker, nothing is installed on the host. Open http://localhost:8080 after `.\run.ps1`.
+services:
+  api:
+    build: ./api
+    volumes:
+      - ../container/output/model:/model:ro   # model exported by notebook 01 (section 7b), read-only
+      - ./state:/state                        # demo queue and audit log (delete the folder contents to reset)
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8000/api/health').status == 200 else 1)"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+  web:
+    build: ./web
+    ports:
+      - "127.0.0.1:8080:80"                   # bound to localhost only
+    depends_on:
+      api:
+        condition: service_healthy

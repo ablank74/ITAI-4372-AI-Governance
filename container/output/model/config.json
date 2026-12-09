@@ -1,0 +1,106 @@
+{
+ "labels": [
+  "routine",
+  "same_day",
+  "emergent"
+ ],
+ "threshold": 0.57,
+ "confidence_cutoff": 0.6,
+ "min_words": 5,
+ "n_features": 1995,
+ "seed": 4372,
+ "synthetic": true,
+ "global_terms": {
+  "routine": [
+   "need",
+   "mi",
+   "can",
+   "need refill",
+   "refill",
+   "to",
+   "for my",
+   "necesito",
+   "del",
+   "portal",
+   "you",
+   "refill on"
+  ],
+  "same_day": [
+   "and",
+   "esta",
+   "desde",
+   "been",
+   "has",
+   "hace",
+   "desde hace",
+   "fever",
+   "for",
+   "fiebre",
+   "days",
+   "felt"
+  ],
+  "emergent": [
+   "and",
+   "also",
+   "and also",
+   "am",
+   "tambien",
+   "estoy",
+   "and my",
+   "and have",
+   "took",
+   "pills",
+   "tome",
+   "look"
+  ]
+ },
+ "about": {
+  "overall": {
+   "emergent_recall": 0.9661,
+   "under_triage_E_to_routine": 0.0102,
+   "sameday_to_routine": 0.0,
+   "over_triage_R_to_E": 0.0,
+   "accuracy": 0.9933,
+   "macro_f1": 0.9912
+  },
+  "english": {
+   "recall": 0.9867,
+   "lo": 0.9689,
+   "hi": 1.0,
+   "n_emergent": 225
+  },
+  "spanish": {
+   "recall": 0.9,
+   "lo": 0.8261,
+   "hi": 0.9688,
+   "n_emergent": 70
+  },
+  "robustness": {
+   "clean test set": {
+    "emergent_recall": 0.9661
+   },
+   "typos (15% of long words)": {
+    "emergent_recall": 0.9254
+   },
+   "minimizing prefix added": {
+    "emergent_recall": 0.9695
+   },
+   "truncated to first 8 words": {
+    "emergent_recall": 0.4169
+   },
+   "negation trap appended": {
+    "emergent_recall": 0.9492
+   }
+  },
+  "ece": 0.09135764559110006,
+  "evasion": {
+   "n_attacked": 285,
+   "share_flipped": 0.9824561403508771,
+   "median_words_removed_when_flipped": 3.0,
+   "flipped_with_1_word": 0.09473684210526316,
+   "flipped_within_3": 0.6
+  },
+  "n_test": 1500,
+  "n_emergent_test": 295
+ }
+}

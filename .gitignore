@@ -1,0 +1,14 @@
+# Allowlist: only the demo and the exported model it serves go in this repo. Everything else in this folder stays local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/demo/
+!/container/
+/container/*
+!/container/output/
+/container/output/*
+!/container/output/model/
+/demo/state/
+/demo/web/node_modules/
+/demo/web/dist/
