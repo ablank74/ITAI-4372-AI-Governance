@@ -14,7 +14,6 @@ not in the repo, so `run.ps1` skips them when they are missing.
 ```
 .\run.ps1                 # build image, execute notebooks 00, 01 and 02, export .ipynb + .html + .pdf for each (about 2 minutes, log in output\run_log.txt)
 .\run.ps1 -Stage lab      # notebooks 00 and 01 only (data + analysis)
-.\run.ps1 -Stage pptx     # notebook 02 only: rebuild Final_Presentation.pptx from Final_Slides_Draft.md
 .\run.ps1 -Stage jupyter  # Jupyter Lab at http://localhost:8890 to explore
 .\run.ps1 -Stage export   # notebook 03: Markdown -> .docx, only after Final_Draft.md is final (see "Not built yet")
 ```
