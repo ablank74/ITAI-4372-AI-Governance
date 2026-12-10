@@ -1,4 +1,4 @@
-2026-12-08 23:45:38
+2026-12-09 18:10:51
 [NbConvertApp] Converting notebook notebook/00_Data_Generation.ipynb to notebook
 [NbConvertApp] Writing 24419 bytes to notebook/00_Data_Generation.ipynb
 [NbConvertApp] Converting notebook notebook/00_Data_Generation.ipynb to html
@@ -10,17 +10,17 @@
 [NbConvertApp] Running bibtex 1 time: ['bibtex', 'notebook']
 [NbConvertApp] WARNING | bibtex had problems, most likely because there were no citations
 [NbConvertApp] PDF successfully created
-[NbConvertApp] Writing 64995 bytes to notebook/00_Data_Generation.pdf
+[NbConvertApp] Writing 64928 bytes to notebook/00_Data_Generation.pdf
 [NbConvertApp] Converting notebook notebook/01_Final_Lab_Notebook.ipynb to notebook
-[NbConvertApp] Writing 128841 bytes to notebook/01_Final_Lab_Notebook.ipynb
+[NbConvertApp] Writing 129382 bytes to notebook/01_Final_Lab_Notebook.ipynb
 [NbConvertApp] Converting notebook notebook/01_Final_Lab_Notebook.ipynb to html
-[NbConvertApp] Writing 547338 bytes to notebook/01_Final_Lab_Notebook.html
+[NbConvertApp] Writing 547959 bytes to notebook/01_Final_Lab_Notebook.html
 [NbConvertApp] Converting notebook notebook/01_Final_Lab_Notebook.ipynb to pdf
-[NbConvertApp] Writing 191199 bytes to notebook.tex
+[NbConvertApp] Writing 191761 bytes to notebook.tex
 [NbConvertApp] Building PDF
 [NbConvertApp] Running xelatex 3 times: ['xelatex', 'notebook.tex', '-quiet']
 [NbConvertApp] Running bibtex 1 time: ['bibtex', 'notebook']
 [NbConvertApp] WARNING | bibtex had problems, most likely because there were no citations
 [NbConvertApp] PDF successfully created
-[NbConvertApp] Writing 181367 bytes to notebook/01_Final_Lab_Notebook.pdf
-2026-12-08 23:47:10
+[NbConvertApp] Writing 182094 bytes to notebook/01_Final_Lab_Notebook.pdf
+2026-12-09 18:12:50
